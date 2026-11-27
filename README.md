@@ -1,20 +1,23 @@
 # BluPay SDK for PHP
 
-Version **0.1.0**. Requires PHP 8.1+ with cURL and Composer 2. Uses BluPay's public v1 API at `https://blupay.me/api`.
+Version **0.1.1**. Requires PHP 8.1+ with cURL and Composer 2. Uses BluPay's public v1 API at `https://blupay.me/api`.
 
 ## Install
 
-With the 0.1.0 source directory unpacked alongside your project:
+Install the tagged release from GitHub:
+
+```sh
+composer config repositories.blupay-php vcs https://github.com/blupay-dev/blupay-php.git
+composer require 'blupay/sdk-php:0.1.1'
+```
+
+With the 0.1.1 source directory unpacked alongside your project:
 
 ```sh
 composer config repositories.blupay-php path ./blupay-php && composer require 'blupay/sdk-php:@dev'
 ```
 
-The registry or Go module command below is used after the matching release is available at its package source. See the version and distribution status in the [BluPay integration docs](https://blupay.me/docs).
-
-```sh
-composer require blupay/sdk-php:^0.1
-```
+Distribution and registry status are listed in the [BluPay integration docs](https://blupay.me/docs#sdks).
 
 ## Create a test invoice
 
