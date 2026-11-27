@@ -1,0 +1,10 @@
+{
+  "name": "blupay/sdk-php",
+  "description": "Server-side BluPay REST API client",
+  "type": "library",
+  "license": "MIT",
+  "require": { "php": "^8.1", "ext-curl": "*", "ext-json": "*" },
+  "autoload": { "psr-4": { "BluPay\\Sdk\\": "src/" } },
+  "scripts": { "test": "php tests/test.php" },
+  "homepage": "https://github.com/stagpunk/blupay-php"
+}
